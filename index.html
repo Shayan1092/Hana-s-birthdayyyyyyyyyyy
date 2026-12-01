@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6b1728">
+  <meta name="description" content="A little collection of memories, letters, and everything I wanted to tell Hana.">
+  <title>For Hana, with love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-flower flower-one" aria-hidden="true">✿</div>
+    <div class="intro-flower flower-two" aria-hidden="true">❀</div>
+    <div class="envelope-wrap">
+      <p class="eyebrow intro-eyebrow">A little something for you</p>
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+        <div class="envelope-back"></div>
+        <div class="letter-preview">
+          <span class="letter-to">For Hana</span>
+          <span class="letter-line"></span>
+          <span class="letter-line short"></span>
+          <span class="letter-sign">Shingara</span>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="wax-seal" aria-hidden="true">H</div>
+      </div>
+      <p class="envelope-instruction">For Hana. Open whenever you're ready.</p>
+      <button class="text-button open-letter" id="openLetter">Open the letter <span aria-hidden="true">↗</span></button>
+    </div>
+    <div class="first-letter" id="firstLetter" aria-hidden="true">
+      <p class="eyebrow">Dear Hana</p>
+      <h1>Before anything else,<br><em>this is for you.</em></h1>
+      <p>I wanted to make you something you could take your time looking through. A place for the pictures, the small things, the days I keep remembering, and the words I don't always manage to say properly.</p>
+      <p>There is no rush. Take your time here.</p>
+      <p class="signature">With love, <span>Shingara</span></p>
+      <button class="primary-button" id="enterSite">Come in <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Back to the beginning">for hana<span>✿</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="chapterNav" aria-label="Open chapter menu"><span></span><span></span></button>
+    <nav class="chapter-nav" id="chapterNav" aria-label="Chapter navigation">
+      <a href="#her">Hana</a><a href="#beginning">The beginning</a><a href="#days">Our days</a><a href="#rickshaw">The rickshaw ride</a><a href="#cosplay">Cosplay day</a><a href="#words">My apology</a><a href="#love">What you mean to me</a><a href="#tomorrow">For you</a>
+    </nav>
+    <a class="header-note" href="#last-letter">A letter for you <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little archive, made for you</p>
+        <h1>For Hana,<br>and all the little<br><em>things I remember.</em></h1>
+        <p class="hero-subtitle">A few memories, a few things I love about you, and some words I've been meaning to put together.</p>
+        <a class="underlined-link" href="#her">Take a look around <span>↓</span></a>
+      </div>
+      <div class="hero-photo-wrap reveal">
+        <div class="hero-photo-frame"><img src="assets/suhana/hana-01.jpg" alt="Suhana outdoors in a maroon outfit" class="hero-photo"></div>
+        <span class="photo-index">01 / A favourite face</span>
+        <span class="side-note">a little archive<br>of us</span>
+        <span class="hero-stamp">H</span>
+      </div>
+      <div class="hero-bottom-note"><span>December 2</span><span class="tiny-rose">✿</span><span>Made with care</span></div>
+    </section>
+
+    <section class="intro-quote section-shell reveal">
+      <span class="quote-mark">“</span>
+      <p>This isn't meant to be perfect or grand. I just wanted you to have something that feels like us.</p>
+      <span class="quote-credit">A note from Shayan</span>
+    </section>
+
+    <section class="chapter section-shell" id="her">
+      <div class="chapter-heading reveal"><p class="eyebrow">A little about you <span>✿</span></p><h2>Things I notice<br><em>about you.</em></h2><p class="chapter-intro">I could fill this page with pictures, but I also wanted to write down some things I notice about you when we're not taking pictures.</p></div>
+      <div class="portrait-layout">
+        <figure class="portrait-large reveal"><img src="assets/suhana/hana-08.jpg" alt="Suhana holding a small gift outdoors"><figcaption>Some pictures just stay with me.</figcaption></figure>
+        <div class="portrait-notes reveal"><p class="handwritten">Hana,</p><p>I love seeing you be yourself. The expressions you make without thinking, the way you get excited about things you like, and the little details that probably seem ordinary to you. I notice them. I like them more than I know how to explain.</p><p>And I hope you know that I don't only admire the way you look in a picture. I admire the person in it. Your creativity, your humour, your interests, and all the parts of you that make you who you are.</p><div class="small-rule"></div><p class="note-small">A few of your pictures, because I could never choose just one.</p></div>
+      </div>
+      <figure class="favorite-portrait reveal">
+        <div class="favorite-label">The one I keep coming back to</div>
+        <img src="assets/suhana/hana-24.jpeg" alt="Hana, in one of Shayan's favourite photographs">
+        <figcaption>My favourite of you. I don't think I need a better reason than that.</figcaption>
+      </figure>
+      <div class="photo-grid portrait-grid" id="suhanaGallery" aria-label="Suhana photo gallery"></div>
+      <p class="gallery-footnote">Tap any photograph to see it a little closer.</p>
+    </section>
+
+    <section class="chapter beginning-section" id="beginning">
+      <div class="section-shell">
+        <div class="chapter-heading reveal"><p class="eyebrow">Where it began <span>✿</span></p><h2>Your first message to me.<br><em>“DO U ALSO PLAY ROBLOX”</em></h2><p class="chapter-intro">I still remember that message. I had you saved as “choto boin” then, and I had no idea that the person behind that name would become this important to me.</p></div>
+        <div class="message-card reveal">
+          <div class="message-topline"><span class="message-avatar">♡</span><span><strong>choto boin</strong><small>saved in my phone as choto boin</small></span><span class="message-date">OUR BEGINNING</span></div>
+          <div class="message-chat">
+            <span class="message-tiny-label">the message that started it all</span>
+            <div class="message-bubble">DO U ALSO PLAY ROBLOX</div>
+            <span class="message-time">I had you saved as “choto boin” back then.</span>
+          </div>
+          <div class="message-bottom"><span>✿</span><p>Imagine all of this beginning with one Roblox question.</p><span>♡</span></div>
+        </div>
+        <div class="story-columns reveal"><p>At first, it was just a reply to my story. Then we kept talking. We became friends, got comfortable with each other, and slowly became part of each other’s everyday lives. I don’t think either of us was thinking about how this would turn out.</p><p>And that is what I love about the beginning. It was so ordinary while it was happening. A random Instagram message, a name saved as “choto boin”, and two people who had no idea that they were starting something that would matter this much.</p></div>
+      </div>
+    </section>
+
+    <section class="chapter section-shell" id="days">
+      <div class="chapter-heading reveal"><p class="eyebrow">The days I keep <span>✿</span></p><h2>A collection<br>of <em>our days.</em></h2><p class="chapter-intro">The pictures from days that were ours. Some are posed, some are completely random, and some make me remember the whole afternoon just by looking at them.</p></div>
+      <div class="days-feature reveal"><img src="assets/us/us-10.jpeg" alt="A photograph from a day spent together"><div class="days-feature-caption"><span>Somewhere in our little archive</span><p>One day at a time.</p></div></div>
+      <div class="milestone-row reveal"><div class="milestone-number">405</div><div><p class="eyebrow">A number I wanted to keep</p><h3>Days of knowing you this way.</h3><p>When I started making this, we had reached 405 days. I wanted to keep that number here.</p></div></div>
+        <div class="first-outing-note reveal"><p class="handwritten">And that first time we went out...</p><p>I still remember how good we looked together. Shibli and Musa saw us, and the whole thing was so funny. It is one of those small memories that still makes me smile when I think about it.</p></div>
+      <div class="photo-grid couple-grid" id="coupleGallery" aria-label="Photographs of Shayan and Suhana together"></div>
+    </section>
+
+    <section class="rickshaw-section">
+      <div class="section-shell rickshaw-inner reveal">
+        <p class="eyebrow">A memory of its own <span>✿</span></p>
+        <h2 id="rickshaw">The rickshaw ride.</h2>
+        <p>I still remember that rickshaw ride. It was our first kiss, and I do not think I need to dress the memory up to explain why it matters to me. It is one of those moments that has stayed with me exactly as it happened.</p>
+        <p>There are plenty of pictures in this little collection, but some memories do not need a photograph to stay clear. This is one of mine.</p>
+      </div>
+    </section>
+
+    <section class="chapter cosplay-section" id="cosplay">
+      <div class="section-shell">
+        <div class="chapter-heading reveal"><p class="eyebrow">A day I keep coming back to <span>✿</span></p><h2>Chrollo and<br><em>Rukia.</em></h2><p class="chapter-intro">You as Rukia Kuchiki. Me as Chrollo Lucilfer. One whole day that I wish I could revisit for a little while.</p></div>
+        <div class="cosplay-story">
+          <figure class="cosplay-photo reveal"><img src="assets/us/us-03.jpeg" alt="Shayan and Suhana in their Chrollo and Rukia cosplay outfits"><figcaption>Our cosplay day</figcaption></figure>
+          <div class="cosplay-copy reveal"><p class="handwritten">I was so nervous that day.</p><p>I remember how much I was overthinking everything. You helped me more than you probably realised. Even with my makeup, you were there helping me get ready, and that meant a lot to me.</p><p>Then the day just became ours. We ate, stayed together, took so many pictures, and had the kind of fun that makes the hours pass without you noticing. By the time we were parting ways near the momo shop close to school, the day already felt like one I would remember. I still remember how good it felt to have you beside me through all of it.</p><p>When I think about that day, I don't only think about the costumes or the pictures. I think about how comfortable and happy I felt with you there. It's one of my favourite memories with you, and I wanted it to have a place of its own here.</p><p class="signature">Chrollo and Rukia, for a day. <span>Us, always in the memory.</span></p></div>
+        </div>
+        <div class="photo-grid cosplay-grid" id="cosplayGallery" aria-label="More photographs from the cosplay day and time together"></div>
+        <p class="gallery-footnote">I wish I could fit every picture from that day here.</p>
+      </div>
+    </section>
+
+    <section class="chapter apology-section" id="words">
+      <div class="section-shell">
+        <div class="chapter-heading reveal"><p class="eyebrow">Something I needed to say <span>✿</span></p><h2>Words I<br><em>owe you.</em></h2><p class="chapter-intro">Some things deserve to be said properly, without trying to make them sound prettier than they are.</p></div>
+        <article class="letter-paper reveal">
+          <p class="letter-date">A letter for Hana</p>
+          <h3>I'm sorry for the times I made things harder.</h3>
+          <p>I have been thinking about the way we have handled things when something goes wrong between us. I know there have been times when I said things without thinking about how they would sound to you. Sometimes I let frustration speak for me. Sometimes I focused too much on explaining myself and not enough on understanding what you were trying to tell me. I am sorry for those moments, and for the times my words made an already difficult situation harder.</p>
+          <p>We have argued over things that probably did not deserve to take so much space between us. I know neither of us gets everything right. There have been moments when I felt hurt too, and moments when you were hurt by me. I am not writing this to divide those moments into whose fault was bigger. I can only be honest about my part, and I know there is a lot I could have handled with more patience.</p>
+          <p>I regret some of the things I have said to you. Even if I was upset at the time, that does not make every word fair or necessary. I should have known when to pause, when to listen, and when to remember that the person I was arguing with is someone I care about. You should not have to guess whether I am going to be gentle with you just because we disagree.</p>
+          <p>I want us to be able to tell each other when something hurts without it turning into a competition. I want both of us to feel heard. I want us to be able to admit when we are wrong, talk about what actually happened, and leave old arguments where they belong instead of bringing them into every new one. I do not expect us to agree on everything. I just hope we can learn to disagree without forgetting to respect each other.</p>
+          <p>There will be bad days. There will be misunderstandings, tired conversations, and times when one of us does not know how to explain what is going on. I do not want to pretend that caring about each other means none of that will happen. What matters is what we choose to do next. I want to choose honesty over hiding things, understanding over assumptions, and a proper conversation over saying something just to win an argument.</p>
+          <p>I also want you to know that I see the good in us. I remember the laughter, the ordinary days, the pictures, the times you helped me, and all the little things that became important without either of us planning them. I do not want difficult moments to be the only things we remember. The good memories matter, and so does the way we treat each other from here.</p>
+          <p>This letter is not a request for you to forget anything or act like everything has always been fine. You do not owe me an immediate answer, and I do not want these words to put pressure on you. I just wanted to say this properly. I am sorry for the things I could have done better. I want to keep growing, not just say that I will. I want my actions, especially on the ordinary days, to make you feel that I mean it.</p>
+          <p>You deserve to be listened to, respected, and cared for even when things are not easy. So do I. I hope we can keep learning how to give that to each other, with patience and with room to be human.</p>
+          <p class="signature">I'm sorry, Hana.<span>Shayan</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter love-section" id="love">
+      <div class="section-shell">
+        <div class="chapter-heading reveal"><p class="eyebrow">Not an apology. Just the truth <span>✿</span></p><h2>What you mean<br><em>to me.</em></h2><p class="chapter-intro">I wanted there to be a part of this website that wasn't about a particular day or a particular photograph. Just you, and what having you in my life has meant to me.</p></div>
+        <div class="love-letter reveal">
+          <p>Hana, I love you in ways that show up in the most ordinary parts of my day. Sometimes it is something as simple as seeing a picture and wanting to send it to you. Sometimes it is remembering a joke, a conversation, or a day out and wishing I could tell you about it again. You have become part of so many little thoughts that I don't always notice how often you cross my mind.</p>
+          <p>I love the time we spend together, whether we have planned something or are just figuring out what to do as the day goes on. I love having memories with you that are funny for no serious reason. I love the pictures we take, even the ones that are slightly chaotic. I love that a random message about Roblox somehow became the beginning of a story with so many chapters behind it.</p>
+          <p>I love that you have your own interests and your own things that make you happy. I love your creativity, especially the things you make with your hands. I love that you chose Rukia for our cosplay day and helped me when I was nervous. I love that you can make an ordinary day feel like one I will remember. These are not grand gestures. They are the details that make me appreciate knowing you.</p>
+          <p>I don't want to make promises that sound beautiful on a screen and then forget what they mean when real life gets difficult. I want to show love in ways that are actually useful. Listening properly. Being honest. Respecting your feelings. Giving each other space when it is needed. Making time for the good days, and being considerate on the difficult ones too.</p>
+          <p>I hope you never feel that you have to be a perfect version of yourself around me. You can have your moods, your worries, your excitement, your quiet days, and all the things that make you human. I want to know you as you are, not as some impossible version of you. And I hope I can be that person for you too.</p>
+          <p>There is still so much I want to learn about you. More things you like, more stories from before I knew you, more little habits I have not noticed yet. I don't want to assume I already know everything. I want to keep paying attention.</p>
+          <p>Thank you for being part of my life, for the memories we have made, and for the person you are. I love you, Hana. Not because every day is perfect, but because even the ordinary days with you have become important to me.</p>
+          <p class="signature">With all my love,<span>Shayan</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter little-things-section" id="little-things">
+      <div class="section-shell">
+        <div class="chapter-heading reveal"><p class="eyebrow">The details I remember <span>✿</span></p><h2>There is more to you<br><em>than a photograph.</em></h2><p class="chapter-intro">I wanted to leave a little space for the things that are yours. The interests, habits and small details that make you Hana.</p></div>
+        <div class="personal-details">
+          <article class="detail-note reveal"><span class="detail-number">01</span><div><h3>The things you make</h3><p>I love that you crochet. You can take a bit of yarn and turn it into something that someone can actually keep and use. You made me a scarf, and I wear it almost every day. I don't think I've told you that properly. It has become one of those things I reach for without even thinking, and knowing you made it makes it mean more to me. I hope you keep making things, because you are genuinely good at turning time and care into something lovely.</p></div></article>
+          <article class="detail-note reveal"><span class="detail-number">02</span><div><h3>Your little Bleach world</h3><p>I know Bleach is your favourite anime, and I love that Rukia was the character you chose for our cosplay day. I got to be Chrollo for a day, you got to be Rukia, and somehow that turned into one of my favourite days with you. I like hearing about the things you enjoy. I want to know the things that make you excited, even when they are little details I would never have discovered on my own.</p></div></article>
+          <article class="detail-note reveal"><span class="detail-number">03</span><div><h3>Hana, and the name you gave me</h3><p>I call you Hana. You call me Shingara. It is such a small thing, but it belongs to us, and that is enough to make it special. I like the familiar comfort of it. I like that a name can sound ordinary to everyone else and still carry a whole collection of memories for the two people who use it.</p></div></article>
+          <article class="detail-note reveal"><span class="detail-number">04</span><div><h3>The colours you love</h3><p>Green is your favourite, so it deserved to lead this little place. I brought in red and white around it because I wanted the whole website to feel balanced and warm. The colours are here because they remind me of your taste, not because I wanted to turn every page into a theme.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter tomorrow-section" id="tomorrow">
+      <div class="section-shell">
+        <div class="chapter-heading reveal"><p class="eyebrow">A wish for you <span>✿</span></p><h2>For all your<br><em>tomorrows.</em></h2><p class="chapter-intro">A birthday wish, but also a wish for the ordinary days after it.</p></div>
+        <div class="wish-layout reveal"><div class="wish-ornament">❀</div><div class="wish-copy"><p>Happy birthday, Hana.</p><p>I hope this year brings you days that feel lighter, things that make you excited to wake up, and people who make you feel appreciated. I hope you get to keep making things, discovering things you love, laughing at the most random things, and becoming more and more yourself.</p><p>I hope you get opportunities that make you proud and little moments that make an ordinary day feel good. I hope you never feel like you have to make yourself smaller to be understood. You deserve kindness, patience, and room to grow into everything you want to be.</p><p>Whatever this next year looks like, I hope it is good to you. You deserve that.</p><p class="signature">Happy birthday, my Hana.<span>With love, Shayan</span></p></div></div>
+      </div>
+    </section>
+
+    <section class="last-letter section-shell" id="last-letter">
+      <div class="last-letter-inner reveal">
+        <p class="eyebrow">Before you go <span>✿</span></p>
+        <h2>One last<br><em>thing.</em></h2>
+        <p>I made this because I wanted you to have something that holds a few of the things I remember and a few of the things I don't say enough. I hope you found a part of yourself in these pages, and I hope you smiled at least once while looking through them.</p>
+        <p>Thank you for the conversations, the pictures, the days out, the silly moments, and the memories I keep returning to. I am glad our paths crossed in the most random way.</p>
+        <p class="signature final-signature">Always your Shingara,<span>Shayan</span></p>
+      </div>
+      <figure class="final-photo reveal"><img src="assets/us/us-04.jpeg" alt="A favourite photograph together"><figcaption>One of my favourite parts of this story is that it's ours.</figcaption></figure>
+      <p class="final-line">I'm glad it was you, Hana.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>Made for Hana, with care</span><span>✿</span><span>December 2</span></footer>
+
+  <div class="music-player" id="musicPlayer" aria-label="Music player">
+    <div class="music-disc" aria-hidden="true"><span>♪</span></div>
+    <div class="music-info"><strong>No Other Heart</strong><span>Mac DeMarco</span></div>
+    <button class="music-toggle" id="musicToggle" aria-expanded="false" aria-controls="spotifyFrame" aria-label="Show music player">♫</button>
+    <div class="spotify-frame" id="spotifyFrame" hidden><iframe title="No Other Heart by Mac DeMarco on Spotify" src="https://open.spotify.com/embed/track/0MBsq3AT6XATaik8obVPiH?utm_source=generator&theme=0&autoplay=1" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="eager"></iframe></div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photograph viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photograph">×</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photograph">‹</button>
+    <img id="lightboxImage" src="" alt="Expanded memory">
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next photograph">›</button>
+    <p id="lightboxCount"></p>
+  </div>
+
+  <div class="note-modal" id="noteModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="noteTitle"><div class="note-modal-card"><button id="noteClose" class="note-close" aria-label="Close note">×</button><p class="eyebrow">A little note</p><h2 id="noteTitle">For you</h2><p id="noteText"></p><span class="note-heart">♡</span></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
